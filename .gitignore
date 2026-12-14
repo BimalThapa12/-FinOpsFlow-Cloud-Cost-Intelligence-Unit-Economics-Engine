@@ -12,7 +12,8 @@ __pycache__/
 # Large datasets
 data/raw/aws_cur_mock.csv
 data/raw/azure_billing_mock.csv
-data/raw/azure_billing_mock.csv
+data/raw/aws_sample_100000.csv
+data/raw/AWS_Data.csv
 # Generated files
 *.parquet
 *.duckdb
