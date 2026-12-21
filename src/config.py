@@ -55,3 +55,8 @@ def initialize_directories():
 
     for directory in directories:
         directory.mkdir(parents=True, exist_ok=True)
+        
+
+PARQUET_DIR = DATA_DIR / "parquet"
+
+REPORT_DIR = OUTPUT_DIR / "reports"
