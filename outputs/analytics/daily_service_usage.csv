@@ -1,0 +1,936 @@
+BillingDate,ServiceName,TotalRecords,BilledCost,EffectiveCost
+2024-09-01,AWS Backup,2,2.2051e-06,0.0
+2024-09-01,AWS CloudTrail,33,0.0,0.0
+2024-09-01,AWS Glue,1,0.0,0.0
+2024-09-01,AWS Key Management Service,17,0.0180945557,0.0
+2024-09-01,AWS Lambda,35,0.0020516861,0.0
+2024-09-01,AWS Secrets Manager,5,0.0172272223,0.0
+2024-09-01,AWS Security Hub,1,0.002,0.0
+2024-09-01,AWS Step Functions,7,0.0047250158,0.0
+2024-09-01,AWS Systems Manager,1,2.5e-05,0.0
+2024-09-01,AWS WAF,4,0.029176866699999998,0.0
+2024-09-01,Amazon API Gateway,4,1.8099199999999998e-05,0.0
+2024-09-01,Amazon CloudFront,33,0.2058215262,0.0
+2024-09-01,Amazon DynamoDB,7,1.5e-05,0.0
+2024-09-01,Amazon EC2 Container Registry (ECR),36,0.0011094883000000002,0.0
+2024-09-01,Amazon ElastiCache,1,0.017,0.0
+2024-09-01,Amazon Elastic Compute Cloud,1203,10.5919776217,4.0
+2024-09-01,Amazon Elastic Container Registry Public,3,0.0,0.0
+2024-09-01,Amazon Elastic Container Service,143,0.11098664270000001,0.0
+2024-09-01,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-01,Amazon Elastic File System,12,0.2325704865,0.0
+2024-09-01,Amazon Glacier,1,5.736e-07,0.0
+2024-09-01,Amazon GuardDuty,3,0.00080828,0.0
+2024-09-01,Amazon Relational Database Service,57,4.8620090926,3.0
+2024-09-01,Amazon Route 53,13,8.12e-05,0.0
+2024-09-01,Amazon Simple Email Service,1,0.0006,0.0
+2024-09-01,Amazon Simple Notification Service,18,1.1290000000000001e-06,0.0
+2024-09-01,Amazon Simple Queue Service,30,0.0015516,0.0
+2024-09-01,Amazon Simple Storage Service,109,0.0013051015,0.0
+2024-09-01,Amazon Virtual Private Cloud,163,0.8495766682,0.0
+2024-09-01,AmazonCloudWatch,251,0.1544039311,0.0
+2024-09-01,CloudWatch Events,4,6.5e-05,0.0
+2024-09-01,Datadog,1,4.7232,5.04
+2024-09-01,Elastic Load Balancing,343,0.5299993041,0.0
+2024-09-02,AWS Backup,2,0.003932707,0.0
+2024-09-02,AWS CloudTrail,39,0.0,0.0
+2024-09-02,AWS Glue,4,0.0,0.0
+2024-09-02,AWS Key Management Service,13,0.0166906668,0.0
+2024-09-02,AWS Lambda,29,0.031745356100000004,0.0
+2024-09-02,AWS Secrets Manager,5,0.0072922222,0.0
+2024-09-02,AWS Security Hub,2,0.024,0.0
+2024-09-02,AWS Step Functions,6,0.0001501076,0.0
+2024-09-02,AWS Systems Manager,4,0.00019999999999999998,0.0
+2024-09-02,AWS WAF,1,0.0069444445,0.0
+2024-09-02,Amazon API Gateway,1,0.00063,0.0
+2024-09-02,Amazon CloudFront,29,0.0634282747,0.0
+2024-09-02,Amazon DynamoDB,21,0.000169,0.0
+2024-09-02,Amazon EC2 Container Registry (ECR),30,0.0041569371999999995,0.0
+2024-09-02,Amazon ElastiCache,1,0.022,0.0
+2024-09-02,Amazon Elastic Compute Cloud,1164,12.4466496427,6.0
+2024-09-02,Amazon Elastic Container Registry Public,2,8.08678e-05,0.0
+2024-09-02,Amazon Elastic Container Service,153,0.1179988625,0.0
+2024-09-02,Amazon Elastic Container Service for Kubernetes,4,0.8,1.0
+2024-09-02,Amazon Elastic File System,9,0.6068417719,0.0
+2024-09-02,Amazon GuardDuty,3,0.0006648,0.0
+2024-09-02,Amazon Relational Database Service,63,3.1664755938,0.0
+2024-09-02,Amazon Route 53,12,5.7199999999999994e-05,0.0
+2024-09-02,Amazon Simple Email Service,2,0.0018,0.0
+2024-09-02,Amazon Simple Notification Service,20,1.3301199999999999e-05,0.0
+2024-09-02,Amazon Simple Queue Service,23,0.0006228959,0.0
+2024-09-02,Amazon Simple Storage Service,98,0.0627321545,0.0
+2024-09-02,Amazon Virtual Private Cloud,156,0.7142006183,0.0
+2024-09-02,AmazonCloudWatch,255,0.3257929785,0.0
+2024-09-02,CloudWatch Events,3,0.004931,0.0
+2024-09-02,Elastic Load Balancing,324,0.5490612398,0.0
+2024-09-02,Red Hat OpenShift Service on AWS,1,0.342,0.0
+2024-09-03,AWS CloudTrail,33,0.0,0.0
+2024-09-03,AWS Glue,2,0.0,0.0
+2024-09-03,AWS Key Management Service,19,0.026388889100000004,0.0
+2024-09-03,AWS Lambda,36,0.4819016976,0.0
+2024-09-03,AWS Secrets Manager,6,0.0088683334,0.0
+2024-09-03,AWS Security Hub,2,0.01,0.0
+2024-09-03,AWS Step Functions,7,0.0071854926,0.0
+2024-09-03,AWS Systems Manager,9,0.01147,0.0
+2024-09-03,AWS WAF,3,0.0083339334,0.0
+2024-09-03,AWS X-Ray,1,0.0,0.0
+2024-09-03,Amazon API Gateway,3,0.001472239,0.0
+2024-09-03,Amazon CloudFront,48,0.3583652014,0.0
+2024-09-03,Amazon DynamoDB,22,0.005984000000000001,0.0
+2024-09-03,Amazon EC2 Container Registry (ECR),22,0.0015060982,0.0
+2024-09-03,Amazon Elastic Compute Cloud,1232,16.0269120003,7.0
+2024-09-03,Amazon Elastic Container Registry Public,1,4.91583e-05,0.0
+2024-09-03,Amazon Elastic Container Service,115,0.5843283719,0.0
+2024-09-03,Amazon Elastic Container Service for Kubernetes,4,0.4,0.0
+2024-09-03,Amazon Elastic File System,11,0.6853047355,0.0
+2024-09-03,Amazon GuardDuty,6,0.00177888,0.0
+2024-09-03,Amazon Lightsail,1,0.1129,0.0
+2024-09-03,Amazon Relational Database Service,52,1.6575343872000001,1.0
+2024-09-03,Amazon Route 53,4,6.280000000000001e-05,0.0
+2024-09-03,Amazon Simple Email Service,4,0.000908898,0.0
+2024-09-03,Amazon Simple Notification Service,21,1.245e-06,0.0
+2024-09-03,Amazon Simple Queue Service,29,0.0157352,0.0
+2024-09-03,Amazon Simple Storage Service,106,0.1451418786,0.0
+2024-09-03,Amazon Virtual Private Cloud,137,0.8382860678,0.0
+2024-09-03,AmazonCloudWatch,239,0.5720811366,0.0
+2024-09-03,CloudWatch Events,1,0.0,0.0
+2024-09-03,Datadog,1,7.3656,7.2
+2024-09-03,Elastic Load Balancing,301,0.48494888259999996,0.0
+2024-09-04,AWS Backup,2,1.441e-07,0.0
+2024-09-04,AWS CloudTrail,31,0.0,0.0
+2024-09-04,AWS Glue,3,0.0,0.0
+2024-09-04,AWS Key Management Service,17,0.0196124446,0.0
+2024-09-04,AWS Lambda,30,0.0418405942,0.0
+2024-09-04,AWS Secrets Manager,4,0.0178427777,0.0
+2024-09-04,AWS Step Functions,9,0.0175524444,0.0
+2024-09-04,AWS Systems Manager,5,0.01597,0.0
+2024-09-04,AWS WAF,1,0.0069444445,0.0
+2024-09-04,Amazon API Gateway,2,0.0010317681,0.0
+2024-09-04,Amazon CloudFront,31,0.0419584633,0.0
+2024-09-04,Amazon DynamoDB,10,0.0,0.0
+2024-09-04,Amazon EC2 Container Registry (ECR),24,0.0377564739,0.0
+2024-09-04,Amazon Elastic Compute Cloud,1157,15.649486641,6.0
+2024-09-04,Amazon Elastic Container Service,123,0.45068412230000005,0.0
+2024-09-04,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-04,Amazon Elastic File System,8,0.1737153287,0.0
+2024-09-04,Amazon GuardDuty,2,0.0005362,0.0
+2024-09-04,Amazon Relational Database Service,41,0.9646581019000001,0.0
+2024-09-04,Amazon Route 53,18,0.0002192,0.0
+2024-09-04,Amazon Simple Email Service,2,0.0008001508000000001,0.0
+2024-09-04,Amazon Simple Notification Service,12,4.5e-08,0.0
+2024-09-04,Amazon Simple Queue Service,20,0.0011992,0.0
+2024-09-04,Amazon Simple Storage Service,84,2.4596012794,2.0
+2024-09-04,Amazon Virtual Private Cloud,157,0.8694120147000001,0.0
+2024-09-04,AmazonCloudWatch,219,0.3800698002,0.0
+2024-09-04,CloudWatch Events,4,6.8e-05,0.0
+2024-09-04,Elastic Load Balancing,339,0.5200106203,0.0
+2024-09-05,AWS CloudTrail,24,0.0,0.0
+2024-09-05,AWS Glue,1,0.0,0.0
+2024-09-05,AWS Key Management Service,11,0.0216230001,0.0
+2024-09-05,AWS Lambda,40,0.0141967563,0.0
+2024-09-05,AWS Secrets Manager,8,0.01555,0.0
+2024-09-05,AWS Security Hub,2,0.232,0.0
+2024-09-05,AWS Step Functions,8,0.000200006,0.0
+2024-09-05,AWS Systems Manager,8,0.016360000000000003,0.0
+2024-09-05,AWS X-Ray,1,0.0,0.0
+2024-09-05,Amazon API Gateway,3,0.00020050150000000002,0.0
+2024-09-05,Amazon CloudFront,32,0.36446719009999995,0.0
+2024-09-05,Amazon DynamoDB,11,0.00021250000000000002,0.0
+2024-09-05,Amazon EC2 Container Registry (ECR),22,0.0005270065,0.0
+2024-09-05,Amazon ElastiCache,3,0.124,0.0
+2024-09-05,Amazon Elastic Compute Cloud,1297,14.5318831212,7.0
+2024-09-05,Amazon Elastic Container Service,195,0.23779351110000002,0.0
+2024-09-05,Amazon Elastic Container Service for Kubernetes,3,0.30000000000000004,0.0
+2024-09-05,Amazon Elastic File System,10,0.3162199433,0.0
+2024-09-05,Amazon GuardDuty,1,0.000322,0.0
+2024-09-05,Amazon QuickSight,3,0.0,0.0
+2024-09-05,Amazon Relational Database Service,55,4.9309615952,1.0
+2024-09-05,Amazon Route 53,11,8.32e-05,0.0
+2024-09-05,Amazon Simple Email Service,3,0.018,0.0
+2024-09-05,Amazon Simple Notification Service,16,2.7848e-06,0.0
+2024-09-05,Amazon Simple Queue Service,56,0.0016324,0.0
+2024-09-05,Amazon Simple Storage Service,88,1.8462061707,2.0
+2024-09-05,Amazon Virtual Private Cloud,149,0.5844511591,0.0
+2024-09-05,AmazonCloudWatch,226,0.4359209107,0.0
+2024-09-05,CloudWatch Events,2,3.3e-05,0.0
+2024-09-05,Elastic Load Balancing,322,0.7341907709,0.0
+2024-09-06,AWS CloudTrail,33,0.0,0.0
+2024-09-06,AWS Glue,2,0.0,0.0
+2024-09-06,AWS Key Management Service,9,0.012503000100000002,0.0
+2024-09-06,AWS Lambda,33,0.46670036649999996,0.0
+2024-09-06,AWS Secrets Manager,4,0.00577,0.0
+2024-09-06,AWS Security Hub,2,0.006,0.0
+2024-09-06,AWS Step Functions,4,0.0093500128,0.0
+2024-09-06,AWS Systems Manager,13,0.01666,0.0
+2024-09-06,AWS WAF,5,0.0182271556,0.0
+2024-09-06,Amazon API Gateway,7,0.0016741468000000001,0.0
+2024-09-06,Amazon CloudFront,40,0.8903511201,0.0
+2024-09-06,Amazon DocumentDB (with MongoDB compatibility),1,0.277,0.0
+2024-09-06,Amazon DynamoDB,14,0.00026149999999999996,0.0
+2024-09-06,Amazon EC2 Container Registry (ECR),20,0.0005344591,0.0
+2024-09-06,Amazon Elastic Compute Cloud,1305,17.7890044913,9.0
+2024-09-06,Amazon Elastic Container Service,146,0.1972820389,0.0
+2024-09-06,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-06,Amazon Elastic File System,8,1.4110145614,1.0
+2024-09-06,Amazon GuardDuty,5,0.00129228,0.0
+2024-09-06,Amazon Lightsail,1,0.1129,0.0
+2024-09-06,Amazon QuickSight,1,0.0,0.0
+2024-09-06,Amazon Relational Database Service,65,1.3076019089000002,0.0
+2024-09-06,Amazon Route 53,19,3.88e-05,0.0
+2024-09-06,Amazon Simple Email Service,2,1.49743e-05,0.0
+2024-09-06,Amazon Simple Notification Service,20,1.7291e-06,0.0
+2024-09-06,Amazon Simple Queue Service,36,0.0033997204,0.0
+2024-09-06,Amazon Simple Storage Service,83,0.0473463274,0.0
+2024-09-06,Amazon Virtual Private Cloud,174,0.8390455243,0.0
+2024-09-06,AmazonCloudWatch,219,0.6694880857,0.0
+2024-09-06,CloudWatch Events,5,0.000103,0.0
+2024-09-06,Elastic Load Balancing,303,0.4875162448,0.0
+2024-09-07,AWS Backup,2,1.495e-07,0.0
+2024-09-07,AWS CloudTrail,31,0.000173,0.0
+2024-09-07,AWS Glue,1,0.0,0.0
+2024-09-07,AWS Key Management Service,15,0.018103555700000003,0.0
+2024-09-07,AWS Lambda,35,0.0324527237,0.0
+2024-09-07,AWS Secrets Manager,3,0.0089088889,0.0
+2024-09-07,AWS Security Hub,1,0.0,0.0
+2024-09-07,AWS Step Functions,2,0.000125,0.0
+2024-09-07,AWS Systems Manager,3,1.5000000000000002e-05,0.0
+2024-09-07,AWS Transfer Family,1,0.3,0.0
+2024-09-07,AWS WAF,2,7.740000000000001e-05,0.0
+2024-09-07,Amazon API Gateway,3,0.00035883590000000004,0.0
+2024-09-07,Amazon CloudFront,35,0.37703668809999996,0.0
+2024-09-07,Amazon DynamoDB,15,0.00291925,0.0
+2024-09-07,Amazon EC2 Container Registry (ECR),20,0.00044612330000000003,0.0
+2024-09-07,Amazon ElastiCache,1,0.017,0.0
+2024-09-07,Amazon Elastic Compute Cloud,1180,9.5607520398,0.0
+2024-09-07,Amazon Elastic Container Registry Public,2,8.08678e-05,0.0
+2024-09-07,Amazon Elastic Container Service,134,0.0312013862,0.0
+2024-09-07,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-07,Amazon Elastic File System,13,0.271487948,0.0
+2024-09-07,Amazon GuardDuty,5,0.0011497999999999999,0.0
+2024-09-07,Amazon Relational Database Service,72,1.5774980382000001,0.0
+2024-09-07,Amazon Route 53,13,5.92e-05,0.0
+2024-09-07,Amazon Simple Email Service,3,0.0022004361,0.0
+2024-09-07,Amazon Simple Notification Service,20,1.2301999999999999e-06,0.0
+2024-09-07,Amazon Simple Queue Service,27,0.0323312,0.0
+2024-09-07,Amazon Simple Storage Service,92,0.10182247550000001,0.0
+2024-09-07,Amazon Virtual Private Cloud,154,0.7273989903,0.0
+2024-09-07,AmazonCloudWatch,208,0.25528779220000003,0.0
+2024-09-07,CloudWatch Events,4,0.000534,0.0
+2024-09-07,Elastic Load Balancing,309,0.6369151859,0.0
+2024-09-08,AWS Backup,1,0.0025514466,0.0
+2024-09-08,AWS CloudTrail,34,0.0,0.0
+2024-09-08,AWS Glue,2,0.0,0.0
+2024-09-08,AWS Key Management Service,13,0.0153137779,0.0
+2024-09-08,AWS Lambda,33,0.0419352568,0.0
+2024-09-08,AWS Secrets Manager,1,0.0005555556,0.0
+2024-09-08,AWS Security Hub,1,0.001,0.0
+2024-09-08,AWS Step Functions,8,0.0415000268,0.0
+2024-09-08,AWS Systems Manager,2,0.023175,0.0
+2024-09-08,Amazon API Gateway,2,7.35e-05,0.0
+2024-09-08,Amazon CloudFront,36,0.1284241692,0.0
+2024-09-08,Amazon DynamoDB,16,0.0052,0.0
+2024-09-08,Amazon EC2 Container Registry (ECR),38,0.07453708009999999,0.0
+2024-09-08,Amazon Elastic Compute Cloud,1179,12.5580113255,0.0
+2024-09-08,Amazon Elastic Container Registry Public,1,0.0005484488,0.0
+2024-09-08,Amazon Elastic Container Service,180,0.42695195350000004,0.0
+2024-09-08,Amazon Elastic Container Service for Kubernetes,3,0.30000000000000004,0.0
+2024-09-08,Amazon Elastic File System,7,0.0630231436,0.0
+2024-09-08,Amazon GuardDuty,1,0.0003608,0.0
+2024-09-08,Amazon Relational Database Service,60,2.2622585285,0.0
+2024-09-08,Amazon Route 53,10,0.0001248,0.0
+2024-09-08,Amazon Simple Email Service,1,0.0002,0.0
+2024-09-08,Amazon Simple Notification Service,19,5.755e-07,0.0
+2024-09-08,Amazon Simple Queue Service,30,0.0002908959,0.0
+2024-09-08,Amazon Simple Storage Service,97,0.0044226427,0.0
+2024-09-08,Amazon Virtual Private Cloud,170,0.7711478988,0.0
+2024-09-08,AmazonCloudWatch,230,0.2322405837,0.0
+2024-09-08,CloudWatch Events,3,3.5e-05,0.0
+2024-09-08,Elastic Load Balancing,323,0.41228437949999996,0.0
+2024-09-09,AWS Backup,1,0.0,0.0
+2024-09-09,AWS CloudTrail,37,0.0,0.0
+2024-09-09,AWS Glue,2,0.0,0.0
+2024-09-09,AWS Key Management Service,17,0.020836333500000002,0.0
+2024-09-09,AWS Lambda,39,0.0828566737,0.0
+2024-09-09,AWS Secrets Manager,3,0.0061111112,0.0
+2024-09-09,AWS Step Functions,11,0.0003024021,0.0
+2024-09-09,AWS Systems Manager,8,0.011575,0.0
+2024-09-09,AWS X-Ray,1,2e-05,0.0
+2024-09-09,Amazon API Gateway,2,0.0521833249,0.0
+2024-09-09,Amazon CloudFront,40,1.2400587352,0.0
+2024-09-09,Amazon DynamoDB,11,0.0036433749999999995,0.0
+2024-09-09,Amazon EC2 Container Registry (ECR),42,0.0005547991000000001,0.0
+2024-09-09,Amazon Elastic Compute Cloud,1284,29.938707761099998,20.0
+2024-09-09,Amazon Elastic Container Registry Public,1,0.000107515,0.0
+2024-09-09,Amazon Elastic Container Service,147,0.6167004582000001,0.0
+2024-09-09,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-09,Amazon Elastic File System,6,0.18655455060000004,0.0
+2024-09-09,Amazon GuardDuty,5,0.1220853197,0.0
+2024-09-09,Amazon Lightsail,1,0.1129,0.0
+2024-09-09,Amazon Relational Database Service,31,6.4341531471,6.0
+2024-09-09,Amazon Route 53,16,0.0004308,0.0
+2024-09-09,Amazon Simple Email Service,1,0.0001,0.0
+2024-09-09,Amazon Simple Notification Service,22,1.0150800000000001e-05,0.0
+2024-09-09,Amazon Simple Queue Service,57,0.015454704000000001,0.0
+2024-09-09,Amazon Simple Storage Service,96,0.0259460083,0.0
+2024-09-09,Amazon Virtual Private Cloud,145,0.6551451553000001,0.0
+2024-09-09,AmazonCloudWatch,268,0.1266297524,0.0
+2024-09-09,CloudWatch Events,4,1.2e-05,0.0
+2024-09-09,Elastic Load Balancing,298,0.2867460949,0.0
+2024-09-09,Red Hat OpenShift Service on AWS,2,0.684,0.0
+2024-09-10,AWS App Runner,1,0.0009333333,0.0
+2024-09-10,AWS Backup,3,0.0027033279,0.0
+2024-09-10,AWS CloudTrail,29,7.5e-05,0.0
+2024-09-10,AWS Glue,2,0.0,0.0
+2024-09-10,AWS Key Management Service,9,0.0091313334,0.0
+2024-09-10,AWS Lambda,26,0.45871010160000003,0.0
+2024-09-10,AWS Secrets Manager,4,0.0022722223,0.0
+2024-09-10,AWS Security Hub,1,0.002,0.0
+2024-09-10,AWS Step Functions,6,0.008300035300000001,0.0
+2024-09-10,AWS Systems Manager,12,0.00244,0.0
+2024-09-10,Amazon API Gateway,2,0.0005145,0.0
+2024-09-10,Amazon CloudFront,31,0.26143922109999995,0.0
+2024-09-10,Amazon DynamoDB,16,0.020549249999999998,0.0
+2024-09-10,Amazon EC2 Container Registry (ECR),25,0.0010829794000000001,0.0
+2024-09-10,Amazon ElastiCache,2,0.056,0.0
+2024-09-10,Amazon Elastic Compute Cloud,1297,19.0352004203,16.0
+2024-09-10,Amazon Elastic Container Service,129,0.0834878181,0.0
+2024-09-10,Amazon Elastic Container Service for Kubernetes,2,0.2,0.0
+2024-09-10,Amazon Elastic File System,12,0.7276173773,1.0
+2024-09-10,Amazon GuardDuty,5,0.007512,0.0
+2024-09-10,Amazon Relational Database Service,68,2.8444474515000002,0.0
+2024-09-10,Amazon Route 53,11,0.00026040000000000004,0.0
+2024-09-10,Amazon Simple Email Service,1,0.0001,0.0
+2024-09-10,Amazon Simple Notification Service,20,4.894e-07,0.0
+2024-09-10,Amazon Simple Queue Service,83,0.0296468,0.0
+2024-09-10,Amazon Simple Storage Service,89,0.043226222099999996,0.0
+2024-09-10,Amazon Virtual Private Cloud,152,0.7383515958,0.0
+2024-09-10,AmazonCloudWatch,210,0.1494803377,0.0
+2024-09-10,AmazonWorkMail,1,0.0222222224,0.0
+2024-09-10,CloudWatch Events,4,5.3e-05,0.0
+2024-09-10,Elastic Load Balancing,315,0.6169788147,0.0
+2024-09-10,Red Hat OpenShift Service on AWS,1,0.342,0.0
+2024-09-11,AWS Backup,5,0.0009543066,0.0
+2024-09-11,AWS CloudTrail,26,0.0,0.0
+2024-09-11,AWS Glue,1,0.0,0.0
+2024-09-11,AWS Key Management Service,15,0.0180555557,0.0
+2024-09-11,AWS Lambda,37,0.0460991066,0.0
+2024-09-11,AWS Secrets Manager,4,0.00502,0.0
+2024-09-11,AWS Step Functions,7,0.00022501940000000002,0.0
+2024-09-11,AWS Systems Manager,32,0.020374999999999997,0.0
+2024-09-11,AWS WAF,2,0.0138888889,0.0
+2024-09-11,Amazon API Gateway,3,7.4896e-06,0.0
+2024-09-11,Amazon CloudFront,35,1.1202326162,1.0
+2024-09-11,Amazon DynamoDB,16,0.00836,0.0
+2024-09-11,Amazon EC2 Container Registry (ECR),30,0.0005111269,0.0
+2024-09-11,Amazon Elastic Compute Cloud,1555,28.1421030353,16.0
+2024-09-11,Amazon Elastic Container Registry Public,1,0.0008154852,0.0
+2024-09-11,Amazon Elastic Container Service,171,0.2129450513,0.0
+2024-09-11,Amazon Elastic Container Service for Kubernetes,2,0.2,0.0
+2024-09-11,Amazon Elastic File System,8,0.026357612000000002,0.0
+2024-09-11,Amazon GuardDuty,3,0.00106424,0.0
+2024-09-11,Amazon Relational Database Service,41,1.9518301679,0.0
+2024-09-11,Amazon Route 53,14,0.0003012,0.0
+2024-09-11,Amazon Simple Email Service,3,0.0001078469,0.0
+2024-09-11,Amazon Simple Notification Service,8,1.291e-07,0.0
+2024-09-11,Amazon Simple Queue Service,51,0.003894,0.0
+2024-09-11,Amazon Simple Storage Service,91,0.3586268393,0.0
+2024-09-11,Amazon Virtual Private Cloud,193,0.7149666294,0.0
+2024-09-11,AmazonCloudWatch,222,0.0869464802,0.0
+2024-09-11,CloudWatch Events,2,2e-05,0.0
+2024-09-11,Datadog,1,2.9808,2.88
+2024-09-11,Elastic Load Balancing,307,3.2714504342999997,3.0
+2024-09-12,AWS Backup,4,7.978e-07,0.0
+2024-09-12,AWS CloudTrail,35,0.0,0.0
+2024-09-12,AWS Glue,1,0.0,0.0
+2024-09-12,AWS Key Management Service,16,0.019471444600000002,0.0
+2024-09-12,AWS Lambda,31,0.0215275706,0.0
+2024-09-12,AWS Secrets Manager,1,0.0005555556,0.0
+2024-09-12,AWS Security Hub,3,0.007,0.0
+2024-09-12,AWS Step Functions,9,0.0005104794,0.0
+2024-09-12,AWS Systems Manager,44,0.000285,0.0
+2024-09-12,AWS WAF,1,0.0069444445,0.0
+2024-09-12,AWS X-Ray,1,2e-05,0.0
+2024-09-12,Amazon API Gateway,4,0.0020055,0.0
+2024-09-12,Amazon CloudFront,32,0.5176986351,0.0
+2024-09-12,Amazon DynamoDB,12,0.01781,0.0
+2024-09-12,Amazon EC2 Container Registry (ECR),26,0.0018143732,0.0
+2024-09-12,Amazon Elastic Compute Cloud,1743,62.3468739574,52.0
+2024-09-12,Amazon Elastic Container Registry Public,1,5.89444e-05,0.0
+2024-09-12,Amazon Elastic Container Service,96,0.0609870849,0.0
+2024-09-12,Amazon Elastic Container Service for Kubernetes,4,0.4,0.0
+2024-09-12,Amazon Elastic File System,10,0.3388262279,0.0
+2024-09-12,Amazon GuardDuty,4,0.001,0.0
+2024-09-12,Amazon Relational Database Service,54,1.1464918754,0.0
+2024-09-12,Amazon Route 53,10,1.8e-05,0.0
+2024-09-12,Amazon Simple Notification Service,18,5.1327e-06,0.0
+2024-09-12,Amazon Simple Queue Service,51,0.0006504,0.0
+2024-09-12,Amazon Simple Storage Service,82,0.2022153077,0.0
+2024-09-12,Amazon Virtual Private Cloud,214,1.0736068053,0.0
+2024-09-12,AmazonCloudWatch,226,0.603714132,0.0
+2024-09-12,CloudWatch Events,2,0.0,0.0
+2024-09-12,Elastic Load Balancing,348,0.6527750245,0.0
+2024-09-13,AWS CloudTrail,30,0.0,0.0
+2024-09-13,AWS Glue,3,0.0,0.0
+2024-09-13,AWS Key Management Service,20,0.0250600002,0.0
+2024-09-13,AWS Lambda,41,0.0993886604,0.0
+2024-09-13,AWS Secrets Manager,2,0.0045094444,0.0
+2024-09-13,AWS Step Functions,7,0.0028523908,0.0
+2024-09-13,AWS Systems Manager,55,0.0151,0.0
+2024-09-13,AWS WAF,1,0.0069444445,0.0
+2024-09-13,Amazon API Gateway,2,0.0001368752,0.0
+2024-09-13,Amazon CloudFront,41,0.921875449,0.0
+2024-09-13,Amazon DevOps Guru,1,0.0,0.0
+2024-09-13,Amazon DocumentDB (with MongoDB compatibility),1,0.277,0.0
+2024-09-13,Amazon DynamoDB,17,0.002119,0.0
+2024-09-13,Amazon EC2 Container Registry (ECR),22,0.0002531956,0.0
+2024-09-13,Amazon ElastiCache,3,0.195,0.0
+2024-09-13,Amazon Elastic Compute Cloud,1781,54.7444211972,39.0
+2024-09-13,Amazon Elastic Container Registry Public,2,0.0237253485,0.0
+2024-09-13,Amazon Elastic Container Service,158,0.9268078383,0.0
+2024-09-13,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-13,Amazon Elastic File System,8,1.1690559315,1.0
+2024-09-13,Amazon GuardDuty,4,0.0014732,0.0
+2024-09-13,Amazon Location Service,1,0.0,0.0
+2024-09-13,Amazon Relational Database Service,50,2.3618313788000003,1.0
+2024-09-13,Amazon Route 53,13,5.24e-05,0.0
+2024-09-13,Amazon Simple Email Service,1,1.2397e-06,0.0
+2024-09-13,Amazon Simple Notification Service,22,1.2661e-06,0.0
+2024-09-13,Amazon Simple Queue Service,40,0.017648,0.0
+2024-09-13,Amazon Simple Storage Service,102,0.0384474785,0.0
+2024-09-13,Amazon Virtual Private Cloud,198,0.8408065942,0.0
+2024-09-13,AmazonCloudWatch,221,0.5760100204,0.0
+2024-09-13,CloudWatch Events,6,0.000286,0.0
+2024-09-13,Elastic Load Balancing,332,0.6004406856,0.0
+2024-09-14,AWS CloudTrail,24,0.0,0.0
+2024-09-14,AWS Glue,1,0.0,0.0
+2024-09-14,AWS Key Management Service,21,0.0356651113,0.0
+2024-09-14,AWS Lambda,34,0.034310472200000004,0.0
+2024-09-14,AWS Secrets Manager,3,0.0011161112,0.0
+2024-09-14,AWS Step Functions,7,0.0002250806,0.0
+2024-09-14,AWS Systems Manager,39,0.00049,0.0
+2024-09-14,AWS WAF,1,0.0041666667,0.0
+2024-09-14,Amazon API Gateway,1,1.4e-05,0.0
+2024-09-14,Amazon CloudFront,27,0.028687210999999997,0.0
+2024-09-14,Amazon DynamoDB,16,0.01131525,0.0
+2024-09-14,Amazon EC2 Container Registry (ECR),22,0.0013497201,0.0
+2024-09-14,Amazon ElastiCache,1,0.022,0.0
+2024-09-14,Amazon Elastic Compute Cloud,1722,69.3335363982,56.0
+2024-09-14,Amazon Elastic Container Registry Public,1,0.0005484488,0.0
+2024-09-14,Amazon Elastic Container Service,171,0.5072661533,0.0
+2024-09-14,Amazon Elastic Container Service for Kubernetes,5,0.5,0.0
+2024-09-14,Amazon Elastic File System,7,0.2495324544,0.0
+2024-09-14,Amazon GuardDuty,2,0.0005016,0.0
+2024-09-14,Amazon Redshift,1,8.9712e-05,0.0
+2024-09-14,Amazon Relational Database Service,50,2.0821062641,0.0
+2024-09-14,Amazon Route 53,13,3.24e-05,0.0
+2024-09-14,Amazon Simple Email Service,2,1.918e-07,0.0
+2024-09-14,Amazon Simple Notification Service,12,3.684e-07,0.0
+2024-09-14,Amazon Simple Queue Service,46,0.0010909116,0.0
+2024-09-14,Amazon Simple Storage Service,109,0.0773941564,0.0
+2024-09-14,Amazon Virtual Private Cloud,193,0.9158444422,0.0
+2024-09-14,AmazonCloudWatch,214,0.4766016517,0.0
+2024-09-14,AmazonWorkMail,1,0.0222222224,0.0
+2024-09-14,CloudWatch Events,3,0.00168,0.0
+2024-09-14,Datadog,1,3.816,3.6
+2024-09-14,Elastic Load Balancing,332,0.8220128673,0.0
+2024-09-15,AWS Backup,1,2.0692e-06,0.0
+2024-09-15,AWS CloudTrail,36,0.0,0.0
+2024-09-15,AWS Glue,1,0.0,0.0
+2024-09-15,AWS Key Management Service,11,0.013148000100000001,0.0
+2024-09-15,AWS Lambda,32,0.0270993,0.0
+2024-09-15,AWS Secrets Manager,3,0.0005805556,0.0
+2024-09-15,AWS Security Hub,1,0.0,0.0
+2024-09-15,AWS Step Functions,10,0.0005023878,0.0
+2024-09-15,AWS Systems Manager,29,0.025945,0.0
+2024-09-15,AWS WAF,2,0.0070134444999999995,0.0
+2024-09-15,Amazon API Gateway,3,0.052541850200000004,0.0
+2024-09-15,Amazon CloudFront,33,0.0363758937,0.0
+2024-09-15,Amazon DynamoDB,17,0.0063575,0.0
+2024-09-15,Amazon EC2 Container Registry (ECR),27,0.0002730519,0.0
+2024-09-15,Amazon ElastiCache,1,0.017,0.0
+2024-09-15,Amazon Elastic Compute Cloud,1600,45.8705174721,33.0
+2024-09-15,Amazon Elastic Container Registry Public,1,0.0236664041,0.0
+2024-09-15,Amazon Elastic Container Service,152,0.25872330649999997,0.0
+2024-09-15,Amazon Elastic Container Service for Kubernetes,3,0.7,1.0
+2024-09-15,Amazon Elastic File System,6,0.5076965859,1.0
+2024-09-15,Amazon GuardDuty,2,0.12420258890000001,0.0
+2024-09-15,Amazon Lightsail,1,0.0,0.0
+2024-09-15,Amazon Location Service,2,0.0,0.0
+2024-09-15,Amazon Relational Database Service,55,4.285559426000001,1.0
+2024-09-15,Amazon Route 53,17,4.28e-05,0.0
+2024-09-15,Amazon Simple Email Service,1,0.0,0.0
+2024-09-15,Amazon Simple Notification Service,23,7.1986e-06,0.0
+2024-09-15,Amazon Simple Queue Service,36,0.0014911517,0.0
+2024-09-15,Amazon Simple Storage Service,86,0.1998861375,0.0
+2024-09-15,Amazon Virtual Private Cloud,201,0.9497671105000001,0.0
+2024-09-15,AmazonCloudWatch,234,0.2178079089,0.0
+2024-09-15,CloudWatch Events,3,0.000141,0.0
+2024-09-15,Elastic Load Balancing,316,0.2579435388,0.0
+2024-09-16,AWS App Runner,1,0.0035,0.0
+2024-09-16,AWS Backup,3,2.807e-07,0.0
+2024-09-16,AWS CloudTrail,36,0.0,0.0
+2024-09-16,AWS Key Management Service,13,0.016309777900000003,0.0
+2024-09-16,AWS Lambda,33,0.0444907767,0.0
+2024-09-16,AWS Secrets Manager,8,0.0244938888,0.0
+2024-09-16,AWS Security Hub,2,0.002,0.0
+2024-09-16,AWS Step Functions,9,5.00304e-05,0.0
+2024-09-16,AWS Systems Manager,57,0.000555,0.0
+2024-09-16,AWS WAF,3,0.0236111112,0.0
+2024-09-16,AWS X-Ray,2,0.00062,0.0
+2024-09-16,Amazon API Gateway,3,0.00040485499999999997,0.0
+2024-09-16,Amazon CloudFront,34,0.2500279483,0.0
+2024-09-16,Amazon DynamoDB,12,0.0078,0.0
+2024-09-16,Amazon EC2 Container Registry (ECR),27,0.0003852576,0.0
+2024-09-16,Amazon ElastiCache,4,0.212,0.0
+2024-09-16,Amazon Elastic Compute Cloud,1841,71.3235047877,61.0
+2024-09-16,Amazon Elastic Container Registry Public,1,0.0607402236,0.0
+2024-09-16,Amazon Elastic Container Service,160,0.48538012210000003,0.0
+2024-09-16,Amazon Elastic Container Service for Kubernetes,5,0.5,0.0
+2024-09-16,Amazon Elastic File System,12,0.7060641371999999,1.0
+2024-09-16,Amazon GuardDuty,3,0.0008636,0.0
+2024-09-16,Amazon Location Service,1,0.0,0.0
+2024-09-16,Amazon Relational Database Service,38,3.7864791393,1.0
+2024-09-16,Amazon Route 53,13,6.84e-05,0.0
+2024-09-16,Amazon Simple Notification Service,8,1.251e-07,0.0
+2024-09-16,Amazon Simple Queue Service,61,0.0012233918000000002,0.0
+2024-09-16,Amazon Simple Storage Service,101,0.1162023525,0.0
+2024-09-16,Amazon Virtual Private Cloud,202,0.8292371716,0.0
+2024-09-16,AmazonCloudWatch,243,0.1436519138,0.0
+2024-09-16,CloudWatch Events,1,0.0,0.0
+2024-09-16,Elastic Load Balancing,317,0.5996421287,0.0
+2024-09-16,Red Hat OpenShift Service on AWS,1,0.342,0.0
+2024-09-17,AWS Backup,3,5.263e-07,0.0
+2024-09-17,AWS CloudTrail,39,0.0,0.0
+2024-09-17,AWS Key Management Service,11,0.011465111200000001,0.0
+2024-09-17,AWS Lambda,35,0.0085995225,0.0
+2024-09-17,AWS Secrets Manager,3,0.0089088889,0.0
+2024-09-17,AWS Step Functions,2,0.00010000300000000001,0.0
+2024-09-17,AWS Systems Manager,57,0.038669999999999996,0.0
+2024-09-17,Amazon API Gateway,7,0.0128349486,0.0
+2024-09-17,Amazon CloudFront,46,0.5706231722,0.0
+2024-09-17,Amazon DynamoDB,4,0.00011224999999999999,0.0
+2024-09-17,Amazon EC2 Container Registry (ECR),22,0.000269659,0.0
+2024-09-17,Amazon ElastiCache,1,0.017,0.0
+2024-09-17,Amazon Elastic Compute Cloud,1826,57.165833411600005,42.0
+2024-09-17,Amazon Elastic Container Registry Public,2,0.11143342590000001,0.0
+2024-09-17,Amazon Elastic Container Service,92,0.0226905895,0.0
+2024-09-17,Amazon Elastic Container Service for Kubernetes,2,0.2,0.0
+2024-09-17,Amazon Elastic File System,4,0.057133480599999995,0.0
+2024-09-17,Amazon GuardDuty,4,0.1272633533,0.0
+2024-09-17,Amazon Relational Database Service,49,1.2992242059999999,0.0
+2024-09-17,Amazon Route 53,6,7.6e-06,0.0
+2024-09-17,Amazon Simple Email Service,1,0.0001,0.0
+2024-09-17,Amazon Simple Notification Service,18,4.789e-07,0.0
+2024-09-17,Amazon Simple Queue Service,86,0.0040940959,0.0
+2024-09-17,Amazon Simple Storage Service,93,0.021193963899999998,0.0
+2024-09-17,Amazon Virtual Private Cloud,191,0.8737293046,0.0
+2024-09-17,AmazonCloudWatch,223,0.34968059970000004,0.0
+2024-09-17,CloudWatch Events,3,3.5e-05,0.0
+2024-09-17,Elastic Load Balancing,349,0.504774659,0.0
+2024-09-18,AWS App Runner,1,0.0005762217,0.0
+2024-09-18,AWS CloudTrail,28,0.0,0.0
+2024-09-18,AWS Glue,2,0.0,0.0
+2024-09-18,AWS Key Management Service,11,0.013936889000000001,0.0
+2024-09-18,AWS Lambda,29,0.5274315901000001,0.0
+2024-09-18,AWS Security Hub,1,0.006,0.0
+2024-09-18,AWS Step Functions,10,0.0024000325,0.0
+2024-09-18,AWS Systems Manager,50,0.06831,0.0
+2024-09-18,AWS WAF,2,0.00099,0.0
+2024-09-18,Amazon API Gateway,2,1.80701e-05,0.0
+2024-09-18,Amazon CloudFront,34,0.2598384533,0.0
+2024-09-18,Amazon DynamoDB,11,0.025412625,0.0
+2024-09-18,Amazon EC2 Container Registry (ECR),26,0.0005694437,0.0
+2024-09-18,Amazon ElastiCache,1,0.017,0.0
+2024-09-18,Amazon Elastic Compute Cloud,1941,96.9531514998,82.0
+2024-09-18,Amazon Elastic Container Service,164,0.1222788036,0.0
+2024-09-18,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-18,Amazon Elastic File System,8,0.7743288583,1.0
+2024-09-18,Amazon GuardDuty,3,0.000813,0.0
+2024-09-18,Amazon Relational Database Service,59,3.7694810621,0.0
+2024-09-18,Amazon Route 53,17,0.00011960000000000002,0.0
+2024-09-18,Amazon Simple Email Service,3,0.0002693238,0.0
+2024-09-18,Amazon Simple Notification Service,17,2.1884e-06,0.0
+2024-09-18,Amazon Simple Queue Service,105,0.0013059812,0.0
+2024-09-18,Amazon Simple Storage Service,109,0.1875512131,0.0
+2024-09-18,Amazon Virtual Private Cloud,200,0.9662073139,0.0
+2024-09-18,AmazonCloudWatch,231,0.3919897583,0.0
+2024-09-18,CloudWatch Events,2,5.4999999999999995e-05,0.0
+2024-09-18,Elastic Load Balancing,351,0.5847235628,0.0
+2024-09-18,Red Hat OpenShift Service on AWS,1,0.342,0.0
+2024-09-19,AWS Backup,1,1.261e-07,0.0
+2024-09-19,AWS CloudTrail,32,0.0,0.0
+2024-09-19,AWS Glue,1,0.0,0.0
+2024-09-19,AWS Key Management Service,14,0.016717666800000003,0.0
+2024-09-19,AWS Lambda,41,0.510658231,0.0
+2024-09-19,AWS Secrets Manager,4,0.0022572223000000002,0.0
+2024-09-19,AWS Security Hub,3,0.007,0.0
+2024-09-19,AWS Step Functions,8,0.0083023982,0.0
+2024-09-19,AWS Systems Manager,41,0.000545,0.0
+2024-09-19,AWS WAF,2,0.0069654445,0.0
+2024-09-19,Amazon API Gateway,4,0.000343,0.0
+2024-09-19,Amazon CloudFront,21,0.0069201964,0.0
+2024-09-19,Amazon DynamoDB,14,0.004818625,0.0
+2024-09-19,Amazon EC2 Container Registry (ECR),33,0.0006669804,0.0
+2024-09-19,Amazon ElastiCache,2,0.056,0.0
+2024-09-19,Amazon Elastic Compute Cloud,1900,72.7286461445,62.0
+2024-09-19,Amazon Elastic Container Service,117,0.1374041553,0.0
+2024-09-19,Amazon Elastic Container Service for Kubernetes,3,0.30000000000000004,0.0
+2024-09-19,Amazon Elastic File System,2,0.012231844,0.0
+2024-09-19,Amazon GuardDuty,4,0.00108284,0.0
+2024-09-19,Amazon Relational Database Service,47,1.7493621796,1.0
+2024-09-19,Amazon Route 53,11,0.0003232,0.0
+2024-09-19,Amazon Simple Email Service,5,0.0015232951999999999,0.0
+2024-09-19,Amazon Simple Notification Service,15,2.277e-07,0.0
+2024-09-19,Amazon Simple Queue Service,109,0.0155798946,0.0
+2024-09-19,Amazon Simple Storage Service,108,0.0413977047,0.0
+2024-09-19,Amazon Virtual Private Cloud,207,0.8582084337,0.0
+2024-09-19,AmazonCloudWatch,240,0.2239925535,0.0
+2024-09-19,CloudWatch Events,2,0.008075,0.0
+2024-09-19,Elastic Load Balancing,328,0.5158681034,0.0
+2024-09-20,AWS App Runner,1,0.0001034969,0.0
+2024-09-20,AWS Backup,3,0.003911007899999999,0.0
+2024-09-20,AWS CloudFormation,1,0.0,0.0
+2024-09-20,AWS CloudTrail,27,0.0,0.0
+2024-09-20,AWS Glue,5,0.0,0.0
+2024-09-20,AWS Key Management Service,14,0.0166696668,0.0
+2024-09-20,AWS Lambda,34,0.0129519969,0.0
+2024-09-20,AWS Secrets Manager,2,0.0033333334,0.0
+2024-09-20,AWS Step Functions,9,0.0070273991,0.0
+2024-09-20,AWS Systems Manager,59,0.01877,0.0
+2024-09-20,AWS WAF,3,0.0208333334,0.0
+2024-09-20,Amazon API Gateway,2,0.0001050986,0.0
+2024-09-20,Amazon CloudFront,45,0.014451035000000001,0.0
+2024-09-20,Amazon DynamoDB,13,0.010536,0.0
+2024-09-20,Amazon EC2 Container Registry (ECR),22,0.0041859789,0.0
+2024-09-20,Amazon ElastiCache,4,0.448,0.0
+2024-09-20,Amazon Elastic Compute Cloud,1944,73.5133341576,58.0
+2024-09-20,Amazon Elastic Container Registry Public,1,5.89444e-05,0.0
+2024-09-20,Amazon Elastic Container Service,122,0.4390226584,0.0
+2024-09-20,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-20,Amazon Elastic File System,7,0.0075127831999999995,0.0
+2024-09-20,Amazon GuardDuty,2,0.0007195999999999999,0.0
+2024-09-20,Amazon Relational Database Service,50,1.5262605551,0.0
+2024-09-20,Amazon Route 53,17,0.00035119999999999997,0.0
+2024-09-20,Amazon Simple Email Service,2,0.0065,0.0
+2024-09-20,Amazon Simple Notification Service,23,6.6868e-06,0.0
+2024-09-20,Amazon Simple Queue Service,65,0.0011742393,0.0
+2024-09-20,Amazon Simple Storage Service,76,0.3623886644,0.0
+2024-09-20,Amazon Virtual Private Cloud,199,0.9404957201,0.0
+2024-09-20,AmazonCloudWatch,238,0.4086076803,0.0
+2024-09-20,CloudWatch Events,4,2.2e-05,0.0
+2024-09-20,Datadog,1,7.2288,7.2
+2024-09-20,Elastic Load Balancing,303,0.1978900765,0.0
+2024-09-21,AWS Backup,1,0.0040964228,0.0
+2024-09-21,AWS CloudTrail,34,0.0,0.0
+2024-09-21,AWS Glue,1,0.0,0.0
+2024-09-21,AWS Key Management Service,12,0.015277777900000001,0.0
+2024-09-21,AWS Lambda,27,0.4659478358,0.0
+2024-09-21,AWS Secrets Manager,5,0.0016966667000000001,0.0
+2024-09-21,AWS Security Hub,2,0.002,0.0
+2024-09-21,AWS Step Functions,9,0.0191750134,0.0
+2024-09-21,AWS Systems Manager,30,0.04164,0.0
+2024-09-21,AWS WAF,1,0.0069444444,0.0
+2024-09-21,Amazon API Gateway,1,1.48954e-05,0.0
+2024-09-21,Amazon CloudFront,36,0.046181008999999995,0.0
+2024-09-21,Amazon DynamoDB,3,0.007079500000000001,0.0
+2024-09-21,Amazon EC2 Container Registry (ECR),21,0.0004917283,0.0
+2024-09-21,Amazon ElastiCache,3,0.068,0.0
+2024-09-21,Amazon Elastic Compute Cloud,1546,38.021925458,28.0
+2024-09-21,Amazon Elastic Container Registry Public,1,0.0010837668,0.0
+2024-09-21,Amazon Elastic Container Service,195,0.0732393655,0.0
+2024-09-21,Amazon Elastic Container Service for Kubernetes,5,0.5,0.0
+2024-09-21,Amazon Elastic File System,6,1.0035809289,1.0
+2024-09-21,Amazon GuardDuty,4,0.00109184,0.0
+2024-09-21,Amazon Lightsail,2,0.0,0.0
+2024-09-21,Amazon Relational Database Service,44,1.6440771641,1.0
+2024-09-21,Amazon Route 53,11,5.72e-05,0.0
+2024-09-21,Amazon Simple Email Service,2,3.18e-07,0.0
+2024-09-21,Amazon Simple Notification Service,13,2.287e-07,0.0
+2024-09-21,Amazon Simple Queue Service,27,0.0017346,0.0
+2024-09-21,Amazon Simple Storage Service,107,0.0927680417,0.0
+2024-09-21,Amazon Virtual Private Cloud,200,0.8479490775,0.0
+2024-09-21,Amazon WorkDocs,1,0.0,0.0
+2024-09-21,AmazonCloudWatch,237,2.8117471016,2.0
+2024-09-21,Datadog,1,7.5312,7.2
+2024-09-21,Elastic Load Balancing,318,0.6890648533,0.0
+2024-09-22,AWS Backup,1,8.043e-07,0.0
+2024-09-22,AWS CloudTrail,36,7.3e-05,0.0
+2024-09-22,AWS Key Management Service,20,0.024376111300000003,0.0
+2024-09-22,AWS Lambda,24,0.0007576207000000001,0.0
+2024-09-22,AWS Secrets Manager,6,0.0078327778,0.0
+2024-09-22,AWS Security Hub,1,0.002,0.0
+2024-09-22,AWS Step Functions,6,1.61e-08,0.0
+2024-09-22,AWS Systems Manager,17,0.016335,0.0
+2024-09-22,AWS WAF,1,0.0069444445,0.0
+2024-09-22,AWS X-Ray,1,0.00302,0.0
+2024-09-22,Amazon CloudFront,20,0.672631631,1.0
+2024-09-22,Amazon DynamoDB,13,0.0136525,0.0
+2024-09-22,Amazon EC2 Container Registry (ECR),35,0.0012231459,0.0
+2024-09-22,Amazon ElastiCache,2,0.178,0.0
+2024-09-22,Amazon Elastic Compute Cloud,1339,36.5812224979,25.0
+2024-09-22,Amazon Elastic Container Registry Public,2,0.2021299584,0.0
+2024-09-22,Amazon Elastic Container Service,74,0.1060065524,0.0
+2024-09-22,Amazon Elastic File System,3,0.0847540239,0.0
+2024-09-22,Amazon GuardDuty,4,0.0016992,0.0
+2024-09-22,Amazon Relational Database Service,51,1.143079902,0.0
+2024-09-22,Amazon Route 53,13,0.0001248,0.0
+2024-09-22,Amazon Simple Notification Service,22,5.369e-07,0.0
+2024-09-22,Amazon Simple Queue Service,27,0.0013648,0.0
+2024-09-22,Amazon Simple Storage Service,97,0.0071243711000000005,0.0
+2024-09-22,Amazon Virtual Private Cloud,166,0.7632641182000001,0.0
+2024-09-22,AmazonCloudWatch,243,0.42805949379999997,0.0
+2024-09-22,CloudWatch Events,3,0.000196,0.0
+2024-09-22,Elastic Load Balancing,331,0.2823395546,0.0
+2024-09-23,AWS Backup,2,0.0023008273,0.0
+2024-09-23,AWS CloudTrail,24,0.0,0.0
+2024-09-23,AWS Config,2,4.671,5.0
+2024-09-23,AWS Glue,2,0.0,0.0
+2024-09-23,AWS Key Management Service,22,0.023665111300000003,0.0
+2024-09-23,AWS Lambda,27,0.0369026799,0.0
+2024-09-23,AWS Secrets Manager,4,0.0022472223,0.0
+2024-09-23,AWS Security Hub,1,0.0,0.0
+2024-09-23,AWS Step Functions,9,0.000125031,0.0
+2024-09-23,AWS Systems Manager,57,0.020124999999999997,0.0
+2024-09-23,Amazon API Gateway,4,0.0003734181,0.0
+2024-09-23,Amazon CloudFront,29,0.002047618,0.0
+2024-09-23,Amazon DynamoDB,15,0.0330015,0.0
+2024-09-23,Amazon EC2 Container Registry (ECR),29,0.0746981902,0.0
+2024-09-23,Amazon ElastiCache,3,0.20700000000000002,0.0
+2024-09-23,Amazon Elastic Compute Cloud,2426,81.2270707978,60.0
+2024-09-23,Amazon Elastic Container Registry Public,5,0.024373159199999998,0.0
+2024-09-23,Amazon Elastic Container Service,225,0.20961055820000002,0.0
+2024-09-23,Amazon Elastic Container Service for Kubernetes,5,0.9,1.0
+2024-09-23,Amazon Elastic File System,5,1.5777698379,2.0
+2024-09-23,Amazon GuardDuty,2,0.0004324,0.0
+2024-09-23,Amazon Relational Database Service,49,2.6187593735,0.0
+2024-09-23,Amazon Route 53,8,0.0001096,0.0
+2024-09-23,Amazon Simple Email Service,1,0.0002,0.0
+2024-09-23,Amazon Simple Notification Service,15,1.53205e-05,0.0
+2024-09-23,Amazon Simple Queue Service,66,0.0015176,0.0
+2024-09-23,Amazon Simple Storage Service,95,0.0211182181,0.0
+2024-09-23,Amazon Virtual Private Cloud,248,0.9367976371000001,0.0
+2024-09-23,AmazonCloudWatch,232,0.2705435466,0.0
+2024-09-23,CloudWatch Events,4,5.1e-05,0.0
+2024-09-23,Elastic Load Balancing,356,0.7746284761,0.0
+2024-09-24,AWS Backup,3,0.0017452710999999999,0.0
+2024-09-24,AWS CloudTrail,33,0.0,0.0
+2024-09-24,AWS Config,1,0.081,0.0
+2024-09-24,AWS Glue,1,0.0,0.0
+2024-09-24,AWS Key Management Service,22,0.027828778000000002,0.0
+2024-09-24,AWS Lambda,28,0.0342216399,0.0
+2024-09-24,AWS Security Hub,1,0.0,0.0
+2024-09-24,AWS Step Functions,12,0.0073250368,0.0
+2024-09-24,AWS Systems Manager,100,0.019855,0.0
+2024-09-24,AWS WAF,2,0.011111111199999999,0.0
+2024-09-24,Amazon API Gateway,3,1.8278e-06,0.0
+2024-09-24,Amazon CloudFront,34,0.1149386552,0.0
+2024-09-24,Amazon DocumentDB (with MongoDB compatibility),1,1.49451e-05,0.0
+2024-09-24,Amazon DynamoDB,10,0.0007815,0.0
+2024-09-24,Amazon EC2 Container Registry (ECR),19,0.0002576998,0.0
+2024-09-24,Amazon ElastiCache,3,0.258,0.0
+2024-09-24,Amazon Elastic Compute Cloud,2961,164.1350824355,139.0
+2024-09-24,Amazon Elastic Container Service,131,0.075453646,0.0
+2024-09-24,Amazon Elastic Container Service for Kubernetes,2,0.6,1.0
+2024-09-24,Amazon Elastic File System,9,0.1339881558,0.0
+2024-09-24,Amazon Relational Database Service,55,1.5849798582,0.0
+2024-09-24,Amazon Route 53,19,0.0002392,0.0
+2024-09-24,Amazon Simple Email Service,7,0.007262075099999999,0.0
+2024-09-24,Amazon Simple Notification Service,17,2.277e-07,0.0
+2024-09-24,Amazon Simple Queue Service,88,0.030425004,0.0
+2024-09-24,Amazon Simple Storage Service,104,0.014313733700000001,0.0
+2024-09-24,Amazon Virtual Private Cloud,260,1.0943986116,0.0
+2024-09-24,Amazon WorkDocs,1,0.0,0.0
+2024-09-24,AmazonCloudWatch,240,0.2208908177,0.0
+2024-09-24,CloudWatch Events,1,4.1e-05,0.0
+2024-09-24,Elastic Load Balancing,329,0.5419839092,0.0
+2024-09-25,AWS Backup,3,0.0017004822,0.0
+2024-09-25,AWS CloudTrail,31,1.6e-05,0.0
+2024-09-25,AWS Config,1,0.753,1.0
+2024-09-25,AWS Glue,5,0.0,0.0
+2024-09-25,AWS Key Management Service,20,0.0238696668,0.0
+2024-09-25,AWS Lambda,34,0.0251878759,0.0
+2024-09-25,AWS Secrets Manager,6,0.0029227778,0.0
+2024-09-25,AWS Security Hub,1,0.0,0.0
+2024-09-25,AWS Step Functions,12,0.0003000524,0.0
+2024-09-25,AWS Systems Manager,97,0.01859,0.0
+2024-09-25,AWS WAF,2,0.0083333334,0.0
+2024-09-25,Amazon API Gateway,6,0.0005262101,0.0
+2024-09-25,Amazon CloudFront,30,0.18302243140000002,0.0
+2024-09-25,Amazon DynamoDB,15,0.00533375,0.0
+2024-09-25,Amazon EC2 Container Registry (ECR),27,0.0382260537,0.0
+2024-09-25,Amazon Elastic Compute Cloud,2973,158.1789774438,138.0
+2024-09-25,Amazon Elastic Container Registry Public,3,0.060906682999999996,0.0
+2024-09-25,Amazon Elastic Container Service,182,0.1699893906,0.0
+2024-09-25,Amazon Elastic Container Service for Kubernetes,5,0.40256947200000004,0.0
+2024-09-25,Amazon Elastic File System,8,0.1180371623,0.0
+2024-09-25,Amazon GuardDuty,8,0.017006,0.0
+2024-09-25,Amazon Lightsail,1,0.0,0.0
+2024-09-25,Amazon Relational Database Service,49,2.0023065335,0.0
+2024-09-25,Amazon Route 53,15,0.0002968,0.0
+2024-09-25,Amazon Simple Email Service,4,0.0204024002,0.0
+2024-09-25,Amazon Simple Notification Service,18,5.41e-07,0.0
+2024-09-25,Amazon Simple Queue Service,55,0.0012003,0.0
+2024-09-25,Amazon Simple Storage Service,111,0.2496353472,0.0
+2024-09-25,Amazon Virtual Private Cloud,294,1.0623549729000001,0.0
+2024-09-25,AmazonCloudWatch,253,0.2536149155,0.0
+2024-09-25,CloudWatch Events,8,0.000332,0.0
+2024-09-25,Elastic Load Balancing,310,0.4078591507,0.0
+2024-09-26,AWS App Runner,1,0.0013644444,0.0
+2024-09-26,AWS Backup,1,0.001297318,0.0
+2024-09-26,AWS CloudTrail,36,0.0,0.0
+2024-09-26,AWS Glue,3,0.0,0.0
+2024-09-26,AWS Key Management Service,17,0.0208603335,0.0
+2024-09-26,AWS Lambda,37,0.4628861139,0.0
+2024-09-26,AWS Secrets Manager,8,0.0111661112,0.0
+2024-09-26,AWS Security Hub,1,0.001,0.0
+2024-09-26,AWS Step Functions,10,0.0121750762,0.0
+2024-09-26,AWS Systems Manager,56,0.015629999999999998,0.0
+2024-09-26,AWS WAF,1,0.0013888889,0.0
+2024-09-26,Amazon API Gateway,1,1.71619e-05,0.0
+2024-09-26,Amazon CloudFront,34,0.26612962019999997,0.0
+2024-09-26,Amazon DocumentDB (with MongoDB compatibility),1,0.277,0.0
+2024-09-26,Amazon DynamoDB,18,0.01730975,0.0
+2024-09-26,Amazon EC2 Container Registry (ECR),15,0.0004000221,0.0
+2024-09-26,Amazon Elastic Compute Cloud,2660,97.7353146788,74.0
+2024-09-26,Amazon Elastic Container Registry Public,1,5.89444e-05,0.0
+2024-09-26,Amazon Elastic Container Service,146,0.0786400649,0.0
+2024-09-26,Amazon Elastic Container Service for Kubernetes,2,0.2,0.0
+2024-09-26,Amazon Elastic File System,10,0.6019047835000001,1.0
+2024-09-26,Amazon GuardDuty,1,0.0059264,0.0
+2024-09-26,Amazon Relational Database Service,67,4.5828534698,1.0
+2024-09-26,Amazon Route 53,8,5.32e-05,0.0
+2024-09-26,Amazon Simple Email Service,3,0.0001360682,0.0
+2024-09-26,Amazon Simple Notification Service,11,4.103e-07,0.0
+2024-09-26,Amazon Simple Queue Service,60,0.0151335,0.0
+2024-09-26,Amazon Simple Storage Service,87,0.0101564594,0.0
+2024-09-26,Amazon Virtual Private Cloud,268,1.1232825952,0.0
+2024-09-26,AmazonCloudWatch,237,21.0263501437,21.0
+2024-09-26,CloudWatch Events,3,1.7e-05,0.0
+2024-09-26,Elastic Load Balancing,324,0.43367509109999997,0.0
+2024-09-26,Red Hat OpenShift Service on AWS,2,0.684,0.0
+2024-09-27,AWS Backup,1,1.293e-07,0.0
+2024-09-27,AWS CloudTrail,28,0.0,0.0
+2024-09-27,AWS Glue,1,0.0,0.0
+2024-09-27,AWS Key Management Service,11,0.011183111200000002,0.0
+2024-09-27,AWS Lambda,42,0.5247224717,0.0
+2024-09-27,AWS Secrets Manager,6,0.0049994444,0.0
+2024-09-27,AWS Step Functions,13,0.0002500693,0.0
+2024-09-27,AWS Systems Manager,92,0.000585,0.0
+2024-09-27,Amazon API Gateway,3,0.000546,0.0
+2024-09-27,Amazon CloudFront,25,0.1328637267,0.0
+2024-09-27,Amazon DynamoDB,17,0.00017999999999999998,0.0
+2024-09-27,Amazon EC2 Container Registry (ECR),32,0.0004647914,0.0
+2024-09-27,Amazon Elastic Compute Cloud,2733,137.1108010566,116.0
+2024-09-27,Amazon Elastic Container Registry Public,2,0.0008744296,0.0
+2024-09-27,Amazon Elastic Container Service,163,0.1330053557,0.0
+2024-09-27,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+2024-09-27,Amazon Elastic File System,8,0.5505040604000001,1.0
+2024-09-27,Amazon GuardDuty,5,0.0014246,0.0
+2024-09-27,Amazon Relational Database Service,44,0.6352690599,0.0
+2024-09-27,Amazon Route 53,17,6.36e-05,0.0
+2024-09-27,Amazon Simple Email Service,1,0.0,0.0
+2024-09-27,Amazon Simple Notification Service,19,1.7101e-06,0.0
+2024-09-27,Amazon Simple Queue Service,48,0.0009052245,0.0
+2024-09-27,Amazon Simple Storage Service,91,0.042819254900000006,0.0
+2024-09-27,Amazon Virtual Private Cloud,279,1.0058417743,0.0
+2024-09-27,AmazonCloudWatch,244,0.3446882044,0.0
+2024-09-27,CloudWatch Events,2,0.0,0.0
+2024-09-27,Elastic Load Balancing,306,0.5252512933,0.0
+2024-09-28,AWS CloudTrail,28,0.0,0.0
+2024-09-28,AWS Glue,1,0.0,0.0
+2024-09-28,AWS Key Management Service,16,0.019468444600000002,0.0
+2024-09-28,AWS Lambda,34,0.513138387,0.0
+2024-09-28,AWS Secrets Manager,6,0.030000000199999998,0.0
+2024-09-28,AWS Security Hub,2,0.003,0.0
+2024-09-28,AWS Step Functions,4,0.0016750145999999998,0.0
+2024-09-28,AWS Systems Manager,46,0.00039500000000000006,0.0
+2024-09-28,AWS X-Ray,1,2e-05,0.0
+2024-09-28,Amazon API Gateway,3,0.0012622431,0.0
+2024-09-28,Amazon CloudFront,42,4.31743123,4.0
+2024-09-28,Amazon DynamoDB,14,0.0013,0.0
+2024-09-28,Amazon EC2 Container Registry (ECR),22,0.001358378,0.0
+2024-09-28,Amazon ElastiCache,3,0.17,0.0
+2024-09-28,Amazon Elastic Compute Cloud,1772,62.0063406355,48.0
+2024-09-28,Amazon Elastic Container Registry Public,1,0.001226045,0.0
+2024-09-28,Amazon Elastic Container Service,151,0.22155681670000002,0.0
+2024-09-28,Amazon Elastic Container Service for Kubernetes,3,0.30000000000000004,0.0
+2024-09-28,Amazon Elastic File System,9,0.6424665232,1.0
+2024-09-28,Amazon GuardDuty,4,0.0009278,0.0
+2024-09-28,Amazon Relational Database Service,44,2.7702954509,0.0
+2024-09-28,Amazon Route 53,11,1.96e-05,0.0
+2024-09-28,Amazon Simple Notification Service,19,1.0568e-06,0.0
+2024-09-28,Amazon Simple Queue Service,28,0.0014042,0.0
+2024-09-28,Amazon Simple Storage Service,92,0.1442766826,0.0
+2024-09-28,Amazon Virtual Private Cloud,190,0.8752699158,0.0
+2024-09-28,AmazonCloudWatch,238,0.6878550682,0.0
+2024-09-28,CloudWatch Events,7,0.006166,0.0
+2024-09-28,Elastic Load Balancing,296,0.45442274099999996,0.0
+2024-09-28,Red Hat OpenShift Service on AWS,1,0.342,0.0
+2024-09-29,AWS App Runner,1,0.0001028451,0.0
+2024-09-29,AWS Backup,1,0.0027355249,0.0
+2024-09-29,AWS CloudFormation,1,0.0,0.0
+2024-09-29,AWS CloudTrail,29,0.0,0.0
+2024-09-29,AWS Glue,2,0.0,0.0
+2024-09-29,AWS Key Management Service,16,0.0181155557,0.0
+2024-09-29,AWS Lambda,34,0.0084890894,0.0
+2024-09-29,AWS Secrets Manager,3,0.0012261111,0.0
+2024-09-29,AWS Security Hub,2,0.002,0.0
+2024-09-29,AWS Step Functions,9,0.0001750236,0.0
+2024-09-29,AWS Systems Manager,30,0.000945,0.0
+2024-09-29,AWS WAF,4,0.0139719112,0.0
+2024-09-29,Amazon API Gateway,2,8.109210000000001e-05,0.0
+2024-09-29,Amazon CloudFront,29,0.057698623899999996,0.0
+2024-09-29,Amazon DocumentDB (with MongoDB compatibility),1,1.49547e-05,0.0
+2024-09-29,Amazon DynamoDB,9,0.004963749999999999,0.0
+2024-09-29,Amazon EC2 Container Registry (ECR),32,0.0235726222,0.0
+2024-09-29,Amazon ElastiCache,1,0.156,0.0
+2024-09-29,Amazon Elastic Compute Cloud,1758,72.4236992425,62.0
+2024-09-29,Amazon Elastic Container Registry Public,3,0.0025110344,0.0
+2024-09-29,Amazon Elastic Container Service,167,0.466767844,0.0
+2024-09-29,Amazon Elastic Container Service for Kubernetes,2,0.2,0.0
+2024-09-29,Amazon Elastic File System,10,1.5860725427,2.0
+2024-09-29,Amazon GuardDuty,4,0.003907600000000001,0.0
+2024-09-29,Amazon OpenSearch Service,3,0.2400035816,0.0
+2024-09-29,Amazon Relational Database Service,62,1.8753404461,0.0
+2024-09-29,Amazon Route 53,10,5.4399999999999994e-05,0.0
+2024-09-29,Amazon Simple Email Service,6,0.0032292747999999997,0.0
+2024-09-29,Amazon Simple Notification Service,14,3.6240999999999997e-06,0.0
+2024-09-29,Amazon Simple Queue Service,29,0.015819,0.0
+2024-09-29,Amazon Simple Storage Service,95,0.0765902966,0.0
+2024-09-29,Amazon Virtual Private Cloud,202,0.8844035786000001,0.0
+2024-09-29,AmazonCloudWatch,256,0.5978883873,0.0
+2024-09-29,CloudWatch Events,2,0.00015000000000000001,0.0
+2024-09-29,Elastic Load Balancing,313,0.3382272752,0.0
+2024-09-30,AWS CloudTrail,36,6.5e-05,0.0
+2024-09-30,AWS Glue,2,0.0,0.0
+2024-09-30,AWS Key Management Service,11,0.011186111200000001,0.0
+2024-09-30,AWS Lambda,38,0.5220101721,0.0
+2024-09-30,AWS Secrets Manager,1,1.5e-05,0.0
+2024-09-30,AWS Security Hub,2,0.116,0.0
+2024-09-30,AWS Step Functions,12,0.0071105899,0.0
+2024-09-30,AWS Systems Manager,91,0.000615,0.0
+2024-09-30,AWS X-Ray,2,0.0,0.0
+2024-09-30,Amazon API Gateway,9,0.0024228773,0.0
+2024-09-30,Amazon CloudFront,33,1.4778404788,2.0
+2024-09-30,Amazon DocumentDB (with MongoDB compatibility),1,0.277,0.0
+2024-09-30,Amazon DynamoDB,10,0.000930875,0.0
+2024-09-30,Amazon EC2 Container Registry (ECR),21,0.0008302139,0.0
+2024-09-30,Amazon ElastiCache,2,0.19,0.0
+2024-09-30,Amazon Elastic Compute Cloud,2570,119.3404298833,107.0
+2024-09-30,Amazon Elastic Container Service,168,0.1272434829,0.0
+2024-09-30,Amazon Elastic Container Service for Kubernetes,3,0.30000000000000004,0.0
+2024-09-30,Amazon Elastic File System,14,0.5140856648000001,0.0
+2024-09-30,Amazon GuardDuty,4,0.00160848,0.0
+2024-09-30,Amazon Redshift,1,9.0648e-05,0.0
+2024-09-30,Amazon Relational Database Service,40,0.8995051022,0.0
+2024-09-30,Amazon Route 53,7,5.32e-05,0.0
+2024-09-30,Amazon Simple Email Service,3,0.005800453499999999,0.0
+2024-09-30,Amazon Simple Notification Service,21,5.1701e-06,0.0
+2024-09-30,Amazon Simple Queue Service,81,0.0014699040000000002,0.0
+2024-09-30,Amazon Simple Storage Service,106,0.0073649813,0.0
+2024-09-30,Amazon Virtual Private Cloud,291,1.1235225794,0.0
+2024-09-30,AmazonCloudWatch,239,1.1963087436,1.0
+2024-09-30,CloudWatch Events,2,0.00018199999999999998,0.0
+2024-09-30,Datadog,1,7.3368,7.2
+2024-09-30,Elastic Load Balancing,345,0.4724926355,0.0
+2024-09-30,Red Hat OpenShift Service on AWS,1,0.342,0.0

@@ -1,0 +1,3 @@
+Model,MAE,RMSE,HoldoutDays,TrainingDays,Selected
+Weekly naive,53.05926312457142,58.81567930840419,7,23,True
+Trailing 7-day mean,53.16135594540816,63.5355267701309,7,23,False

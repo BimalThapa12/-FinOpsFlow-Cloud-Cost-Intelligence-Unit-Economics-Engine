@@ -1,0 +1,42 @@
+RegionName,TotalRecords,BilledCost,EffectiveCost
+US East (N. Virginia),22027,372.45649903250006,164.0
+US West (Oregon),31565,201.0450464648,29.0
+EU (Frankfurt),3549,65.2485552897,36.0
+Asia Pacific (Singapore),1267,46.2749275838,35.0
+Unknown,400,44.406206,40.32
+Asia Pacific (Tokyo),2006,24.9792791507,0.0
+US East (Ohio),3371,19.7282625899,3.0
+Asia Pacific (Mumbai),1970,17.1593507713,0.0
+EU (London),1044,11.7208148065,0.0
+EU (Stockholm),835,5.9701072772999995,0.0
+United States,289,5.4053682647,3.0
+South America (Sao Paulo),541,4.5962018155,0.0
+Asia Pacific,103,4.4205227027000005,4.0
+US West (N. California),658,3.0748627069,-3.0
+Europe,273,3.0566891733,1.0
+Africa (Cape Town),154,3.041421808,3.0
+Any,79,2.6850176691,0.0
+Asia Pacific (Sydney),993,2.5396690561,0.0
+EU (Ireland),698,2.3738942684,0.0
+EU (Paris),427,1.5214468486000001,0.0
+India,54,0.8253941838,0.0
+Canada,36,0.4033447633,0.0
+Canada (Central),177,0.3412306983,0.0
+Asia Pacific (Osaka),192,0.23749947940000002,0.0
+Asia Pacific (Seoul),195,0.18345367340000002,0.0
+Australia,51,0.13901893640000001,0.0
+Europe (Zurich),18,0.1337333329,0.0
+Middle East (UAE),10,0.0733333336,0.0
+South Africa,13,0.0149083809,0.0
+Middle East (Bahrain),5,0.00125356,0.0
+EU (Milan),4,0.001176,0.0
+Middle East,16,0.0010083146,0.0
+Asia Pacific (Jakarta),5,0.0003956,0.0
+Asia Pacific (Melbourne),2,0.0,0.0
+Asia Pacific (Hyderabad),2,0.0,0.0
+Asia Pacific (Hong Kong),2,0.0,0.0
+Europe (Spain),1,0.0,0.0
+External,21195,0.0,0.0
+Global,2,0.0,0.0
+South America,31,-0.5647106540000001,-1.0
+Japan,91,-9.882848832899999,-10.0

@@ -1,0 +1,16 @@
+ServiceName,CreditRecords,BilledCredit,EffectiveCredit
+Amazon Elastic Compute Cloud,134,-1163.5726964292,-1159.0
+Amazon CloudFront,20,-11.0669870214,-11.0
+Amazon Relational Database Service,1,-8.208,-8.0
+Amazon Elastic File System,1,-5.797823382,-6.0
+Amazon Virtual Private Cloud,5,-3.12,-2.0
+AWS Lambda,26,-2.0635302206,-2.0
+AmazonCloudWatch,18,-1.128419062,-1.0
+Amazon Elastic Container Service,10,-0.99249,0.0
+Amazon Simple Storage Service,9,-0.3923515218,0.0
+Amazon DocumentDB (with MongoDB compatibility),1,-0.0511302,0.0
+AWS Key Management Service,1,-0.033843,0.0
+Elastic Load Balancing,2,-0.016000693599999997,0.0
+AWS Data Transfer,50,-0.0095656218,0.0
+Amazon Simple Email Service,3,-0.0004028368,0.0
+Amazon Simple Queue Service,1,-3.84e-05,0.0

@@ -1,0 +1,51 @@
+ServiceName,TotalRecords,BilledCost,EffectiveCost
+Amazon Elastic Compute Cloud,53025,593.4386748268,214.0
+Amazon Relational Database Service,1563,65.5146904594,9.0
+Datadog,7,40.9824,40.32
+AmazonCloudWatch,7055,33.489925368,23.0
+Amazon Virtual Private Cloud,5959,23.1469700787,-2.0
+Elastic Load Balancing,9690,18.1701169048,3.0
+Amazon Elastic File System,251,9.5384300632,8.0
+Amazon Elastic Container Service for Kubernetes,76,9.102569472,4.0
+Amazon Elastic Container Service,4480,6.6999440055,0.0
+Amazon Simple Storage Service,2894,6.6168699435,4.0
+AWS Config,4,5.505,6.0
+Amazon CloudFront,1036,3.8618792024000017,-3.0
+AWS Lambda,1034,3.5176821053,-2.0
+Red Hat OpenShift Service on AWS,10,3.4200000000000004,0.0
+Amazon ElastiCache,42,2.447,0.0
+Savings Plans for AWS Compute usage,3,2.318,0.0
+Amazon DocumentDB (with MongoDB compatibility),7,1.0568996998000002,0.0
+AWS Key Management Service,454,0.526784782,0.0
+Amazon Elastic Container Registry Public,38,0.5150781034,0.0
+Amazon GuardDuty,103,0.4295187019,0.0
+AWS Security Hub,35,0.42500000000000004,0.0
+AWS Systems Manager,1144,0.42164999999999997,0.0
+Amazon Lightsail,7,0.3387,0.0
+AWS Transfer Family,1,0.3,0.0
+Amazon EC2 Container Registry (ECR),789,0.27401307789999996,0.0
+Amazon OpenSearch Service,3,0.2400035816,0.0
+Amazon Simple Queue Service,1551,0.2209524148,0.0
+Amazon DynamoDB,399,0.21812825,0.0
+AWS WAF,44,0.2097561565,0.0
+AWS Secrets Manager,118,0.2032794453,0.0
+AWS Step Functions,242,0.1598966879,0.0
+Amazon API Gateway,92,0.1318143285,0.0
+Amazon Simple Email Service,68,0.06985410959999999,0.0
+AmazonWorkMail,2,0.0444444448,0.0
+AWS Backup,46,0.0279358747,0.0
+CloudWatch Events,94,0.023282999999999998,0.0
+AWS App Runner,6,0.0065803414,0.0
+Amazon Route 53,377,0.003806,0.0
+AWS X-Ray,10,0.0037,0.0
+AWS CloudTrail,952,0.000402,0.0
+Amazon Redshift,2,0.00018036000000000001,0.0
+Amazon Simple Notification Service,521,8.5308e-05,0.0
+Amazon Glacier,1,5.736e-07,0.0
+Amazon QuickSight,4,0.0,0.0
+AWS CloudFormation,2,0.0,0.0
+AWS Glue,53,0.0,0.0
+Amazon DevOps Guru,1,0.0,0.0
+Amazon Location Service,4,0.0,0.0
+Amazon WorkDocs,2,0.0,0.0
+AWS Data Transfer,50,-0.0095656218,0.0

@@ -1,0 +1,61 @@
+{
+    "Pipeline": "FinOpsFlow",
+    "Provider": "AWS",
+    "Status": "Success",
+    "ExecutionTime": "2026-12-21T11:02:28.979339+00:00",
+    "FileHash": "0231f965edc8b5aacbd3a048071adcfdde611d49661dfafa45686ce57f984c86",
+    "DataQuality": {
+        "TotalRecords": 9441,
+        "ValidRecords": 9441,
+        "RejectedRecords": 0,
+        "MissingCost": 0,
+        "InvalidCost": 0,
+        "MissingDates": 0,
+        "InvalidDates": 0,
+        "MissingCurrency": 0,
+        "MissingCategory": 0,
+        "ExactDuplicates": 0,
+        "NegativeBilledCost": 32,
+        "NegativeEffectiveCost": 10
+    },
+    "SchemaComparison": {
+        "ExistingColumns": 41,
+        "IncomingColumns": 44,
+        "CommonColumns": 41,
+        "NewColumns": [
+            "ChargeClass",
+            "CommitmentDiscountName",
+            "ResourceName"
+        ],
+        "MissingColumns": []
+    },
+    "DuplicateDetection": {
+        "IncomingRecords": 9441,
+        "PotentialDuplicates": 660,
+        "UnmatchedRecords": 8781,
+        "OverlapPercentage": 6.99
+    },
+    "BillingPeriods": [
+        {
+            "BillingPeriod": "2024-09-01 00:00:00",
+            "ExistingRecords": 94351,
+            "IncomingRecords": 9441,
+            "ExistingCost": 833.6123,
+            "IncomingCost": 112.1662,
+            "Status": "Overlapping Period"
+        }
+    ],
+    "Storage": {
+        "Status": "Skipped",
+        "StoredRecords": 0,
+        "Reason": "File already processed"
+    },
+    "ParquetExport": {
+        "Status": "Success",
+        "ExportedRecords": 9441,
+        "FileName": "aws_focus_0231f965edc8b5aacbd3a048071adcfdde611d49661dfafa45686ce57f984c86.parquet",
+        "FileSizeKB": 494.41,
+        "Compression": "ZSTD",
+        "Path": "D:\\infotact_finop_Project\\-FinOpsFlow-Cloud-Cost-Intelligence-Unit-Economics-Engine\\data\\parquet\\aws_focus_0231f965edc8b5aacbd3a048071adcfdde611d49661dfafa45686ce57f984c86.parquet"
+    }
+}
