@@ -4,9 +4,9 @@ from src.config import ANALYTICS_DIR
 from src.analytics_common import load_snapshot, safe_divide, export_reports
 
 
-def generate_cost_analytics(df=None):
+def generate_cost_analytics(df=None, output_dir=None, provider="AWS"):
     if df is None:
-        df = load_snapshot()
+        df = load_snapshot(provider)
     usage = df[df["ChargeCategory"].eq("Usage")]
     credits = df[df["ChargeCategory"].eq("Credit")]
 
@@ -69,4 +69,4 @@ def generate_cost_analytics(df=None):
         "region_cost": region, "charge_category": category, "cost_concentration": concentration,
         "credit_analysis": credit, "discount_analysis": discount, "resource_cost": resources,
         "operational_cost": breakdown, "daily_service_usage": service_daily
-    }, ANALYTICS_DIR)
+    }, ANALYTICS_DIR if output_dir is None else output_dir)

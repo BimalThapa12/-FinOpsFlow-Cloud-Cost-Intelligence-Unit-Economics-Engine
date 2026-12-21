@@ -29,3 +29,48 @@ logs/
 
 # Environment variables
 .env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw billing datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Cleaned datasets
+data/cleaned/*
+!data/cleaned/.gitkeep
+
+# Parquet datasets
+data/parquet/*
+!data/parquet/.gitkeep
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Generated analytics and reports
+outputs/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db

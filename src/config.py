@@ -60,3 +60,11 @@ def initialize_directories():
 PARQUET_DIR = DATA_DIR / "parquet"
 
 REPORT_DIR = OUTPUT_DIR / "reports"
+
+AZURE_RAW_PATH = RAW_DATA_DIR / "azure_billing_focus.csv"
+
+AZURE_CLEANED_PATH = (
+    CLEANED_DATA_DIR / "azure_focus_cleaned.csv"
+)
+
+AZURE_TABLE = "azure_focus"

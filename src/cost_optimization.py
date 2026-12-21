@@ -5,7 +5,7 @@ from src.config import (OPTIMIZATION_DIR, COST_SHARE_THRESHOLD,
 from src.analytics_common import export_reports
 
 
-def generate_recommendations(analytics, anomaly_reports, unit_reports):
+def generate_recommendations(analytics, anomaly_reports, unit_reports=None, output_dir=None):
     findings = []
     def add(category, service, priority, cost, date, finding, action, basis):
         findings.append({
@@ -25,7 +25,7 @@ def generate_recommendations(analytics, anomaly_reports, unit_reports):
             row.ExcessCost, row.BillingDate, f"Excess billed usage cost: USD {row.ExcessCost:.2f}",
             "Inspect charge descriptions, resources and deployment/usage changes on this date.",
             "AWS rolling billed usage baseline")
-    for row in unit_reports["daily_unit_economics"].itertuples(index=False):
+    for row in (unit_reports["daily_unit_economics"].itertuples(index=False) if unit_reports is not None else []):
         if pd.notna(row.EfficiencyScore) and row.EfficiencyScore < EFFICIENCY_THRESHOLD:
             add("Cost Efficiency", "Application Infrastructure", "Medium",
                 row.UsageEffectiveCost, row.BillingDate, f"Efficiency score: {row.EfficiencyScore:.2f}",
@@ -36,4 +36,4 @@ def generate_recommendations(analytics, anomaly_reports, unit_reports):
     ])
     result["PriorityRank"] = result["Priority"].map({"High": 1, "Medium": 2, "Low": 3})
     result = result.sort_values(["PriorityRank", "ObservedCostUSD"], ascending=[True, False]).reset_index(drop=True)
-    return export_reports({"cost_recommendations": result}, OPTIMIZATION_DIR)
+    return export_reports({"cost_recommendations": result}, OPTIMIZATION_DIR if output_dir is None else output_dir)

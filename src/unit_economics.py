@@ -25,7 +25,7 @@ def read_telemetry(path):
     return telemetry
 
 
-def calculate_unit_economics(analytics, telemetry_path=TELEMETRY_PATH, synthetic=True):
+def calculate_unit_economics(analytics, telemetry_path=TELEMETRY_PATH, synthetic=True, output_dir=None):
     telemetry = read_telemetry(telemetry_path)
     unit = analytics["operational_cost"].merge(telemetry, on="BillingDate", how="left", validate="one_to_one")
     if unit[ACTIVITY].isna().any().any():
@@ -66,4 +66,4 @@ def calculate_unit_economics(analytics, telemetry_path=TELEMETRY_PATH, synthetic
         ratio_total("APIRequests"), ratio_total("Transactions"),
         ratio_total("ActiveCustomers"), ratio_total("DataProcessedGB")
     ], "TelemetryType": unit["TelemetryType"].iloc[0]})
-    return export_reports({"daily_unit_economics": unit, "service_unit_economics": service, "unit_kpis": kpis}, UNIT_ECONOMICS_DIR)
+    return export_reports({"daily_unit_economics": unit, "service_unit_economics": service, "unit_kpis": kpis}, UNIT_ECONOMICS_DIR if output_dir is None else output_dir)

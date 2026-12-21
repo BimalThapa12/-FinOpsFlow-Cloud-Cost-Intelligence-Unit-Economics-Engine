@@ -14,7 +14,7 @@ def predict(history, days, name):
     raise ValueError(f"Unknown method: {name}")
 
 
-def forecast_costs(analytics):
+def forecast_costs(analytics, output_dir=None):
     series = (analytics["operational_cost"].set_index("BillingDate")
               ["UsageBilledCost"].sort_index().asfreq("D"))
     horizon = int(FORECAST_DAYS)
@@ -37,4 +37,4 @@ def forecast_costs(analytics):
         "ForecastUsageBilledCost": predict(series, horizon, selected),
         "Model": selected, "Currency": "USD", "ForecastOrigin": series.index.max()
     })
-    return export_reports({"cost_forecast": future, "forecast_metrics": metrics}, FORECAST_DIR)
+    return export_reports({"cost_forecast": future, "forecast_metrics": metrics}, FORECAST_DIR if output_dir is None else output_dir)

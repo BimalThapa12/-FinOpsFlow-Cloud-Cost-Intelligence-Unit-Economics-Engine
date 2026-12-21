@@ -23,7 +23,7 @@ def score_costs(frame):
     return frame
 
 
-def detect_anomalies(analytics):
+def detect_anomalies(analytics, output_dir=None):
     op = analytics["operational_cost"].set_index("BillingDate").sort_index()
     dates = pd.date_range(op.index.min(), op.index.max(), freq="D")
     daily = op["UsageBilledCost"].reindex(dates).rename("DailyCost").rename_axis("BillingDate").reset_index()
@@ -51,4 +51,4 @@ def detect_anomalies(analytics):
         "daily_cost_analysis": daily, "daily_anomalies": anomalies,
         "service_daily_analysis": service_daily, "service_anomalies": service_anomalies,
         "root_cause_analysis": root
-    }, ANOMALY_DIR)
+    }, ANOMALY_DIR if output_dir is None else output_dir)
