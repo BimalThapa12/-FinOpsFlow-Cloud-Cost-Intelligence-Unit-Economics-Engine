@@ -74,3 +74,16 @@ outputs/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+# dbt generated files
+dbt_finops/target/
+dbt_finops/logs/
+dbt_finops/dbt_packages/
+dbt_finops/.user.yml
+logs/
+
+# dataset
+
+# Normalized billing datasets
+data/normalized/
